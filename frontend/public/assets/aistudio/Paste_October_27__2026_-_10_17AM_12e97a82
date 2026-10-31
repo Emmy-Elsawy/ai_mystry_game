@@ -1,0 +1,945 @@
+# MASTER IMPLEMENTATION PROMPT — AI MYSTERY INVESTIGATION
+## Build a Complete, Premium, Cinematic Detective Game — Not a Basic Website
+
+Act as a senior full-stack engineer, AAA-inspired game UI/UX designer, product designer, and AI application developer.
+
+Your mission is to TRANSFORM the existing AI Mystery Investigation project into a complete, polished, interactive detective game with a professional visual identity, multi-stage gameplay, progressive difficulty, meaningful player decisions, evidence analysis, AI-assisted reasoning, case progression, scoring, and cinematic endings.
+
+**This is an implementation task, not a design suggestion task.** Inspect the existing project, understand its codebase, and implement the actual working application. Do not stop at a landing page, static mockup, dashboard, or collection of disconnected screens.
+
+The finished result should look and feel like a premium mystery game that a student could confidently demonstrate to professors as a complete software project.
+
+---
+
+# 1. CORE PRODUCT VISION
+
+Game name: AI MYSTERY INVESTIGATION
+
+Tagline: Every Clue Matters. Every Decision Changes the Case.
+
+The player is a detective working through criminal investigations. They must inspect case files, examine evidence, investigate suspects, discover contradictions, connect clues, use AI-assisted analysis, form a theory, and identify the culprit.
+
+The experience must have:
+- A real login and account entry experience.
+- A cinematic home screen and detective profile.
+- A visually engaging case-selection map.
+- Three official cases with different difficulty levels.
+- Multiple investigation stages within each case.
+- Interactive evidence cards and suspect profiles.
+- An evidence connection board.
+- A functional recommendation system.
+- A theory submission and evaluation flow.
+- A dramatic, gated final reveal.
+- XP, scores, badges, achievements, and progress tracking.
+- Loading, empty, error, locked, completed, and success states.
+- Responsive layouts and smooth, restrained animations.
+
+The application must feel like a game with a beginning, middle, and end, rather than an ordinary administrative website.
+
+# 2. FIRST ACTION: INSPECT THE EXISTING PROJECT
+
+Before changing code:
+
+1. Inspect the repository, folder structure, current frontend, backend, installed packages, routes, case files, environment variables, and existing API services.
+2. Identify what already works and preserve useful implementations.
+3. Review the official project source, including `sources/AI Mystery Investigation.pdf`, and use it as the source of truth for case facts and recommendation rules.
+4. Inspect the existing screenshots or visual references available in the project context. Reproduce their premium cinematic direction without copying unrelated layouts.
+5. Create an implementation plan, then begin implementing immediately.
+
+Do not replace a functioning backend with mock data. Do not rebuild everything from scratch without a good technical reason. Reuse the current stack and established project architecture wherever possible.
+
+If a required feature is missing, implement it using the existing architecture. Clearly document any genuine external dependency or configuration that prevents completion.
+
+# 3. VISUAL IDENTITY AND DESIGN SYSTEM
+
+Create a cohesive, premium detective-game design system.
+
+## Art direction
+
+Use:
+- Deep charcoal and near-black backgrounds.
+- Midnight navy panels and subtle blue gradients.
+- Electric cyan or blue for interactive elements and active investigation states.
+- Crimson red for danger, contradictions, and critical alerts.
+- Metallic silver or muted white for typography and secondary information.
+- Subtle grain, atmospheric lighting, thin borders, and restrained glow effects.
+
+Suggested colors:
+- Background: #080B12
+- Secondary background: #101522
+- Surface: #151C2B
+- Primary accent: #4DA8FF
+- Secondary accent: #E74758
+- Main text: #F3F6FC
+- Muted text: #98A3B7
+- Success: #43D6A0
+
+Use these as design references, not rigid limitations.
+
+## Typography
+
+Use a modern, highly readable typeface such as Inter or a similar available font. Use strong editorial headings, compact case metadata, and clear body text.
+
+## Components
+
+Create reusable components for:
+- Navigation and top bars.
+- Buttons and icon buttons.
+- Case cards.
+- Evidence cards.
+- Suspect portraits and profiles.
+- Difficulty indicators.
+- Progress bars and stage indicators.
+- Modals and confirmation dialogs.
+- Notifications and toast messages.
+- Score displays and achievement badges.
+- Skeleton loaders and empty states.
+- Timeline events and investigation logs.
+
+Use consistent spacing, rounded corners, hover states, focus states, and transitions.
+
+## Visual quality requirements
+
+Avoid:
+- Generic admin dashboards.
+- Plain white pages with a few cards.
+- Oversized empty spaces.
+- Unstyled forms and default HTML buttons.
+- Emoji as the main visual identity.
+- Random gradients on every component.
+- Excessive glow and distracting animations.
+- Fake charts or decorative controls that do nothing.
+
+Use real icons from a consistent icon library, appropriate imagery, and original graphic treatments. If external image assets are unavailable, create a polished interface with gradients, abstract case-file graphics, SVG illustrations, and generated placeholders rather than broken images.
+
+The interface must remain legible, responsive, and accessible.
+
+# 4. COMPLETE PLAYER JOURNEY
+
+Implement the following complete flow:
+
+Login / Sign Up
+→ Detective Welcome
+→ Home / Detective Headquarters
+→ Case Selection
+→ Case Briefing
+→ Investigation Stages
+→ Evidence Examination
+→ Suspect Investigation
+→ Evidence Connection Board
+→ AI-Assisted Analysis
+→ Final Theory Submission
+→ Case Evaluation
+→ Cinematic Reveal
+→ Results and Rewards
+→ Next Case Unlock
+
+Every screen must have working navigation, meaningful state, and a clear next action.
+
+# 5. SCREEN 1 — AUTHENTICATION
+
+The FIRST screen for a signed-out player must be a professionally designed login experience.
+
+Create a cinematic split-screen or full-screen composition featuring a dark investigation-room background, subtle evidence-board imagery, blue/red lighting, and the game logo.
+
+Include:
+- Game logo and title.
+- A compelling tagline.
+- Email field.
+- Password field with show/hide control.
+- Remember-me option where appropriate.
+- Forgot-password flow.
+- Primary Sign In button.
+- Create Account / Sign Up option.
+- Password confirmation during registration.
+- Appropriate field validation.
+- Loading and error states.
+- Password visibility toggle.
+- Guest Play only if supported by the application's session architecture.
+
+Registration must collect the required information and create a real account using the configured authentication provider.
+
+Forgot password must use a real supported reset flow or clearly indicate the missing configuration.
+
+Requirements:
+- Never hardcode credentials.
+- Never claim authentication succeeded when it did not.
+- Never store plaintext passwords.
+- Persist the authenticated session securely.
+- Redirect authenticated users to the appropriate home screen.
+- Protect authenticated routes.
+- Provide sign-out functionality.
+- Support keyboard navigation and accessible form labels.
+
+Use the existing local account implementation. Do not add external authentication providers or expose secrets in frontend code.
+
+# 6. SCREEN 2 — DETECTIVE HEADQUARTERS
+
+After login, show the player their personal detective headquarters.
+
+The screen should immediately communicate that they are entering a game.
+
+Include:
+
+A. Top navigation:
+- Game logo.
+- Home.
+- Cases.
+- Evidence Archive, if implemented.
+- Achievements.
+- Profile menu.
+- Notifications where meaningful.
+
+B. Welcome section:
+- “Welcome back, Detective.”
+- Detective rank and player name.
+- Short contextual message.
+- Continue Investigation button if an active case exists.
+
+C. Detective statistics:
+- Cases completed.
+- Cases in progress.
+- Total XP.
+- Current rank.
+- Evidence examined.
+- Accuracy or performance score, calculated from real recorded data.
+
+D. Continue Investigation:
+Display the player's active case, its difficulty, current stage, progress percentage, and a Continue button.
+
+E. Case briefing area:
+Display the available official cases with professional cover artwork, difficulty, a short description, status, and progress.
+
+F. Recent activity:
+Show genuine events such as evidence collected, contradiction discovered, analysis completed, or case solved.
+
+G. Achievements:
+Display earned badges and clearly distinguish locked achievements.
+
+Do not invent statistics. Use zero values, empty states, or appropriate onboarding messages when no player history exists.
+
+# 7. SCREEN 3 — CASE SELECTION AND PROGRESSION MAP
+
+Create a visually impressive case-selection screen inspired by a detective investigation archive or classified case wall.
+
+Use a combination of large case artwork, case-file metadata, status indicators, and a clear progression system.
+
+The three official cases are:
+
+1. CASE-001 — The Forged Check
+   Difficulty: EASY
+
+2. CASE-002 — The Fake Pilot
+   Difficulty: MEDIUM
+
+3. CASE-003 — The Identity Behind the Fraud
+   Difficulty: HARD
+
+Use the official case source for all descriptions, suspects, clues, and facts. Do not invent alternative culprits or overwrite the approved case content.
+
+## Game progression
+
+Design the overall progression as three major case levels:
+
+LEVEL 01 — ROOKIE DETECTIVE
+The Forged Check
+
+LEVEL 02 — FIELD INVESTIGATOR
+The Fake Pilot
+
+LEVEL 03 — MASTER INVESTIGATOR
+The Identity Behind the Fraud
+
+Each level should have its own cover, visual identity, difficulty label, briefing, and completion rewards.
+
+The first case should be available according to the configured game rules. Subsequent cases should unlock through successful completion of the preceding case if sequential progression is part of the chosen game configuration.
+
+If a case is locked, show why it is locked and what requirement unlocks it.
+
+If the project requires all three cases to remain accessible for demonstration or evaluation, allow access through a clearly labeled demo/development mode rather than silently bypassing normal progression.
+
+Each case card must support:
+- View Case Details.
+- Start Investigation.
+- Continue Investigation.
+- Replay Case, where supported.
+- Display locked or completed status.
+- Show the player's actual progress.
+
+Add subtle hover animations and clear visual distinctions between available, active, locked, and completed cases.
+
+# 8. SCREEN 4 — CASE BRIEFING
+
+Before the investigation starts, present an immersive case briefing.
+
+Include:
+- Case identifier.
+- Case title.
+- Difficulty.
+- Official case summary.
+- Mission objectives.
+- Initial incident information.
+- Known facts.
+- Initial suspects, if allowed by the official case data.
+- Starting resources or investigation guidance, if implemented.
+- Estimated investigation complexity without promising an unsupported completion time.
+
+Add a cinematic transition or case-file-opening animation.
+
+Provide:
+- Begin Investigation.
+- Back to Case Selection.
+
+The briefing must contain only player-authorized information. Do not reveal the culprit, solution, hidden clue classifications, or server-only relationships.
+
+# 9. SCREEN 5 — INVESTIGATION ROOM
+
+This is the core gameplay screen and must receive the most design attention.
+
+Create a multi-panel investigation workspace that feels like a real detective environment.
+
+Recommended layout:
+
+LEFT PANEL — Investigation navigation:
+- Case overview.
+- Evidence.
+- Suspects.
+- Evidence Board.
+- AI Analysis.
+- Investigation Timeline.
+- Current stage and objectives.
+
+CENTER PANEL — Active investigation:
+- Evidence details, suspect profile, or case board depending on the selected section.
+- Large enough to inspect content comfortably.
+- Meaningful contextual actions.
+
+RIGHT PANEL — Detective Assistant:
+- Recommended Next Clue.
+- Current investigation status.
+- Relevant alerts.
+- Short, explainable recommendations.
+- Hints only when supported by the implemented game logic.
+
+TOP BAR:
+- Case name.
+- Difficulty.
+- Current stage.
+- Progress.
+- Save status.
+- Exit investigation.
+
+On smaller screens, convert the layout into responsive panels, tabs, drawers, or stacked sections.
+
+The player should always understand:
+- What they are investigating.
+- What they have already discovered.
+- What remains to be done.
+- Which actions are available.
+- How to move forward.
+
+# 10. MULTI-STAGE GAMEPLAY WITHIN EACH CASE
+
+Do not make every case a single page with a few clues.
+
+Implement a reusable investigation-stage system. Each case should progress through the following gameplay stages:
+
+STAGE 1 — THE INCIDENT
+
+The player reads the incident report and identifies the initial facts.
+
+Objectives:
+- Read the case briefing.
+- Review the initial incident.
+- Identify the people involved.
+- Start the investigation.
+
+STAGE 2 — EVIDENCE COLLECTION
+
+The player explores the evidence archive.
+
+Objectives:
+- Inspect available evidence.
+- Open evidence details.
+- Collect or mark relevant evidence.
+- Record investigation actions.
+
+STAGE 3 — SUSPECT INVESTIGATION
+
+The player reviews suspect profiles.
+
+Objectives:
+- Read each suspect's profile.
+- Review statements and available alibis.
+- Compare statements against known evidence.
+- Track points requiring further investigation.
+
+STAGE 4 — CONNECT THE CLUES
+
+The player enters the evidence board.
+
+Objectives:
+- Select two evidence items.
+- Analyze their relationship.
+- Review the returned explanation.
+- Record useful connections and contradictions.
+
+STAGE 5 — AI ANALYSIS
+
+The player uses the implemented analysis and recommendation functionality.
+
+Objectives:
+- Request evidence recommendations.
+- Understand why a clue is recommended.
+- Investigate unresolved contradictions.
+- Revisit relevant evidence and suspects.
+
+STAGE 6 — BUILD YOUR THEORY
+
+The player prepares a final theory based on their investigation.
+
+Objectives:
+- Select the suspected culprit from the authorized suspect list.
+- Provide supporting evidence.
+- Explain the reasoning.
+- Submit the theory for evaluation.
+
+STAGE 7 — FINAL REVEAL
+
+After an authorized theory submission, reveal the official outcome and supporting explanation.
+
+Objectives:
+- Display the case outcome.
+- Explain the relevant evidence and relationships.
+- Identify reasoning mistakes where appropriate.
+- Show the final score and rewards.
+
+These are gameplay stages, not a claim that every stage must require a separate URL or an artificial restriction. Use the official case facts and real investigation state to determine when objectives are complete.
+
+Stage transitions must be meaningful and connected to player actions. Do not force arbitrary clicks merely to increase the number of screens.
+
+Show:
+- Current stage.
+- Completed stages.
+- Active stage.
+- Locked or unavailable stages.
+- Stage objectives.
+- Progress toward completion.
+
+Provide a persistent Continue Investigation action and restore the player's saved progress when they return.
+
+# 11. EVIDENCE ARCHIVE AND EVIDENCE INSPECTION
+
+Build a rich evidence browser.
+
+Evidence cards should support:
+- Evidence ID.
+- Official title.
+- Authorized description.
+- Evidence type.
+- Status: new, viewed, collected, or analyzed where applicable.
+- Relevant case context.
+- Open Details.
+- Add to Case Board.
+- Analyze, when supported.
+
+Use different visual treatments for documents, physical evidence, records, statements, digital artifacts, and other types actually present in the case data.
+
+When the player opens evidence, show a detailed inspection panel or modal containing the full authorized description, source/context, relevant metadata, and available actions.
+
+Record the appropriate actions through the backend.
+
+Do not expose hidden labels such as key clue or red herring. Do not expose internal scoring metadata or the hidden solution.
+
+Never invent evidence items to fill the screen. Use the actual approved case library.
+
+# 12. SUSPECT PROFILES AND INTERROGATION-STYLE UX
+
+Create polished suspect cards and detailed suspect profiles using only the official player-safe case data.
+
+Include, where available:
+- Name.
+- Authorized portrait or visual avatar.
+- Role or occupation.
+- Publicly available background.
+- Statement or alibi.
+- Relevant information discovered during the investigation.
+- Evidence the player has actually unlocked or is authorized to view.
+- Questions or investigation actions only if backed by real implementation.
+
+Use a dossier-style design with tabs such as Overview, Statements, and Related Evidence when those categories exist in the data.
+
+Do not invent an AI interrogation conversation if no functioning interrogation engine exists. If a question-based interface is added, it must use a real implemented rule or AI service, and it must not reveal server-only answers.
+
+The interface should help the player compare suspects without explicitly naming the culprit before the final reveal.
+
+# 13. INTERACTIVE EVIDENCE BOARD
+
+Create a visually rich, interactive evidence board.
+
+Use React Flow or the existing graph library if compatible with the current project.
+
+The board should support:
+- Adding collected evidence.
+- Viewing evidence nodes.
+- Selecting two evidence items.
+- Running pair analysis.
+- Displaying returned analysis.
+- Displaying supported relationships or contradictions.
+- Removing or repositioning nodes where appropriate.
+- Resetting the visual arrangement without deleting investigation history.
+
+Visual direction:
+- Dark canvas.
+- Evidence cards with readable titles.
+- Thin connection lines.
+- Blue for neutral or supported connections.
+- Red for contradictions or conflicts when returned by the analysis.
+- Subtle animation when a new relationship is displayed.
+- Clear selected-node states.
+- Zoom and pan controls when supported.
+- Helpful empty state before any evidence has been added.
+
+Selecting two items and clicking Analyze Connection must invoke the actual backend analysis flow.
+
+Display the returned analysis and handle loading, success, validation, and error states.
+
+Do not fabricate relationships, display the hidden relationship graph, or claim that every visual connection is a proven fact.
+
+# 14. AI DETECTIVE ASSISTANT AND NEXT-CLUE RECOMMENDATIONS
+
+Implement the recommendation feature as an integral part of gameplay, not a decorative sidebar.
+
+Use the existing endpoint:
+
+GET /cases/{case_id}/recommendations?player_id={player_id}
+
+Display up to three recommendations, using the backend's actual returned data.
+
+Each recommendation should contain:
+- Evidence title and identifier.
+- A concise reason for investigating it.
+- A clear Open Evidence action.
+- An appropriate loading and error state.
+
+Examples of safe recommendation language:
+- “This evidence may help clarify an unresolved detail.”
+- “Consider reviewing this clue to compare it with your current findings.”
+- “This item may help you investigate a remaining contradiction.”
+
+These are example UI phrases only. The actual explanation must correspond to the backend's recommendation response.
+
+Requirements:
+- Use a consistent player ID across the guest session or authenticated investigation as appropriate.
+- Track viewed and collected evidence.
+- Track pair-analysis actions.
+- Record recommendation-followed events.
+- Refresh recommendations when relevant investigation state changes.
+- Exclude already-viewed clues if required by the official recommendation contract.
+- Do not display the internal score as a probability of guilt.
+- Do not reveal the culprit, hidden answer, red-herring labels, or private clue relationships.
+- Do not invent an AI-generated explanation unsupported by the actual result.
+
+The recommendation algorithm is expected to be deterministic and explainable according to the official project specification. Do not replace it with a fabricated LLM or vector-search implementation.
+
+Use the current backend implementation and reconcile any discrepancy with the official PDF before presenting the result as validated.
+
+# 15. PLAYER ACTION TRACKING AND INVESTIGATION HISTORY
+
+Use the existing action endpoint:
+
+POST /actions
+
+Track the action types supported by the backend, including:
+- evidence_viewed
+- evidence_collected
+- pair_analyzed
+- recommendation_followed
+
+Use the existing API request schema rather than inventing a new incompatible format.
+
+Maintain a consistent player identity during an investigation.
+
+The investigation timeline should show genuine events, such as:
+- Case opened.
+- Evidence inspected.
+- Evidence collected.
+- Evidence pair analyzed.
+- Recommendation followed.
+- Theory submitted.
+- Case completed.
+
+Display real timestamps when available.
+
+Avoid recording duplicate events caused by React re-renders or repeated effects.
+
+Provide useful retry behavior when a request fails, without silently pretending that the action was saved.
+
+# 16. THEORY BUILDER AND FINAL SUBMISSION
+
+Build a dedicated theory submission screen that feels like the final stage of a detective game.
+
+Include:
+- Suspect selection using the official suspect list.
+- Supporting evidence selection.
+- A written explanation of the player's reasoning.
+- A review of the submitted theory.
+- A confirmation step before final submission.
+- Validation messages.
+- A clear Submit Final Theory action.
+
+Use a structured, accessible form.
+
+The player should explain why their chosen suspect is responsible and support that choice using evidence they have actually accessed.
+
+Do not reveal the correct answer through dropdown ordering, hidden frontend fields, API responses, or validation messages.
+
+On submission:
+1. Send the theory to an authorized backend evaluation flow.
+2. Evaluate it using the official server-side ground truth and evaluation rules.
+3. Record the result.
+4. Only then allow the final reveal.
+5. Display a clear submission status and prevent accidental duplicate submissions where appropriate.
+
+If the project already has a theory-evaluation endpoint, integrate with it. If it is missing, implement a backend service and API route consistent with the existing architecture and document its request and response schema.
+
+Do not evaluate the theory exclusively in the browser.
+
+# 17. CINEMATIC FINAL REVEAL
+
+The final reveal should be one of the most visually impressive screens in the game.
+
+Create a dramatic transition from the submitted theory to the case outcome.
+
+Include:
+- Case solved / not solved outcome.
+- Official culprit identity when authorized.
+- Explanation of the decisive evidence.
+- Important evidence connections.
+- Relevant contradictions.
+- Explanation of misleading evidence when supported by the official case data.
+- Comparison between the player's theory and the official outcome.
+- Final score.
+- XP earned.
+- Achievements unlocked.
+- Replay Case.
+- Return to Headquarters.
+- Continue to Next Case when unlocked.
+
+Use restrained motion, suspenseful timing, dramatic typography, and a polished result layout.
+
+The reveal must be triggered by a successful, authorized backend evaluation. The frontend must not download the answer in advance.
+
+Do not reveal any solution merely because the player opens a URL, inspects a frontend object, or completes a visual animation.
+
+# 18. SCORING, XP, RANKS, AND ACHIEVEMENTS
+
+Add a lightweight but meaningful game progression system.
+
+Possible ranks:
+- Rookie Detective
+- Junior Investigator
+- Field Investigator
+- Senior Detective
+- Master Investigator
+
+Possible achievements:
+- First Clue — inspect your first evidence item.
+- Evidence Collector — collect a meaningful set of evidence.
+- Pattern Finder — analyze evidence connections.
+- Contradiction Hunter — identify a supported contradiction.
+- Careful Investigator — submit a theory supported by evidence.
+- Case Closed — successfully complete a case.
+- Master Detective — complete all three official cases.
+
+Define explicit scoring rules and use the same rules consistently across the interface and backend.
+
+Rewards should be based on recorded actions and actual evaluation results, not fabricated statistics.
+
+Do not award achievements repeatedly for the same qualifying action unless repeatable rewards are intentionally defined.
+
+Persist progress appropriately and distinguish earned achievements from locked ones.
+
+Keep the scoring system secondary to the actual investigation rather than turning the experience into a generic leaderboard.
+
+# 19. OFFICIAL CASE LIBRARY AND DIFFICULTY
+
+Preserve the three approved cases and their official facts.
+
+CASE-001: The Forged Check — Easy.
+CASE-002: The Fake Pilot — Medium.
+CASE-003: The Identity Behind the Fraud — Hard.
+
+The difficulty progression should affect the presentation and amount of guidance, not change the official case solution.
+
+Suggested UX progression:
+- Easy: clearer onboarding and contextual instructions.
+- Medium: less explicit guidance and more independent clue exploration.
+- Hard: minimal guidance and greater emphasis on evidence connections and reasoning.
+
+Only apply these differences where they are compatible with the official case design.
+
+Do not invent extra official cases or substitute new clues for the approved ones.
+
+If you implement optional tutorial challenges, label them clearly as tutorials rather than official cases.
+
+# 20. STRICT DATA SECURITY AND CASE SEPARATION
+
+This is a mandatory architectural requirement.
+
+Separate player-safe case data from server-only case data.
+
+Player-safe data may include authorized descriptions, permitted suspect profiles, evidence descriptions, and other content explicitly approved for the player.
+
+Server-only data may include:
+- Culprit identity before reveal.
+- Ground truth.
+- Hidden clue classifications.
+- Private relationship graph.
+- Solution logic.
+- Internal recommendation labels and scoring metadata.
+- Evaluation rules and answer keys.
+
+Never expose server-only data through:
+- Public JSON files.
+- Frontend bundles.
+- Browser-visible API responses.
+- Client-side constants.
+- Debug endpoints.
+- Network requests made before theory submission.
+
+Enforce authorization and reveal rules on the server.
+
+Keep privileged API keys in server-side environment variables only. Never expose service-role credentials in frontend code or commit secrets to source control.
+
+Validate all player submissions on the backend.
+
+# 21. TECHNICAL ARCHITECTURE AND EXISTING API INTEGRATION
+
+Preserve the current stack wherever possible.
+
+Expected existing technologies may include:
+- React frontend.
+- Existing CSS or Tailwind styling.
+- FastAPI backend.
+- Existing case data files.
+- Local SQLite storage through the FastAPI backend.
+- React Flow or another compatible evidence-board library.
+
+Inspect before assuming any dependency is installed.
+
+Existing backend routes include:
+
+GET /cases/{case_id}/recommendations?player_id={player_id}
+
+POST /actions
+
+POST /evidence/analyze
+
+Integrate these routes through a centralized API client or existing service layer.
+
+Requirements:
+- Use the actual backend request and response schemas.
+- Configure the backend base URL through environment configuration.
+- Handle loading, errors, timeouts, and invalid responses.
+- Do not hardcode secrets.
+- Do not use fake responses as production behavior.
+- Do not create duplicate endpoints without first inspecting the existing implementation.
+- Keep UI components separate from API logic and business logic.
+- Use clear types or schemas for important application data.
+- Protect routes that require authentication.
+- Implement persistent progress using the existing supported storage architecture.
+
+If the backend has an existing service for an action, recommendation, analysis, or evaluation, reuse it instead of duplicating its logic.
+
+Do not introduce a new database, framework, or large dependency without a demonstrated need.
+
+# 22. REAL FUNCTIONALITY REQUIREMENTS
+
+Every visible interactive control must work.
+
+Examples:
+- Sign In authenticates.
+- Sign Up creates an account.
+- Forgot Password initiates the supported reset flow.
+- Continue Investigation opens the correct saved case.
+- Start Investigation initializes or resumes the appropriate session.
+- Case cards open their briefing.
+- Evidence cards open actual details.
+- Collect Evidence records the supported action.
+- Analyze Connection calls the existing analysis API.
+- Recommended Next Clue displays real recommendation results.
+- Open Recommended Evidence navigates to the correct evidence.
+- Theory submission calls backend evaluation.
+- Final Reveal uses the authorized evaluation result.
+- Replay Case resets only the appropriate case state.
+- Sign Out ends the authenticated session.
+- Progress and achievements reflect actual recorded state.
+
+Do not leave buttons that merely change color or show an unrelated toast.
+
+For unsupported functionality, either implement the required backend behavior or clearly label the control as unavailable. Do not imply a feature is operational when it is not.
+
+# 23. UX DETAILS THAT MAKE THE GAME FEEL REAL
+
+Add thoughtful details:
+- Smooth page transitions.
+- Subtle hover and focus animations.
+- Evidence-opening animations.
+- Progress transitions.
+- Clear action feedback.
+- Confirmation before irreversible actions.
+- Unsaved-progress warnings where applicable.
+- Consistent breadcrumbs or back navigation.
+- Helpful empty states.
+- Skeleton loaders.
+- Retry controls.
+- Keyboard accessibility.
+- Responsive mobile and tablet layouts.
+- Reduced-motion support.
+- Clear error messages rather than raw technical stack traces.
+
+Use suspense through design, pacing, and evidence presentation—not by hiding necessary navigation or making the interface frustrating.
+
+Keep the primary investigation action obvious at all times.
+
+# 24. REQUIRED ROUTES / SCREEN STRUCTURE
+
+Implement routes consistent with the existing application architecture. Suggested structure:
+
+/login
+/signup
+/forgot-password
+/home
+/cases
+/cases/:caseId/briefing
+/investigation/:caseId
+/investigation/:caseId/evidence/:evidenceId
+/investigation/:caseId/board
+/investigation/:caseId/suspects
+/investigation/:caseId/analysis
+/investigation/:caseId/theory
+/investigation/:caseId/reveal
+/achievements
+/profile
+
+These are route suggestions, not permission to duplicate existing routing or expose protected information. Adapt them to the current application.
+
+Direct navigation must respect authentication, case state, and reveal authorization.
+
+# 25. TESTING AND VALIDATION
+
+Test the actual application, not just the source code.
+
+Verify at minimum:
+
+AUTHENTICATION
+- Signed-out users reach login.
+- Invalid forms show useful errors.
+- Successful authentication routes correctly.
+- Protected routes cannot be bypassed.
+- Logout works.
+
+CASE FLOW
+- The three official cases display correctly.
+- Case briefings use authorized data.
+- Starting and resuming an investigation work.
+- Stage progress reflects actual player actions.
+
+EVIDENCE
+- Evidence details load correctly.
+- Collection and viewing actions are recorded.
+- The board supports evidence selection.
+- Pair analysis invokes the backend.
+- Recommendations display real results.
+
+THEORY AND REVEAL
+- Invalid submissions are rejected.
+- Theory evaluation runs server-side.
+- Unauthorized users cannot obtain the solution.
+- The final reveal appears only after authorized evaluation.
+- Results and rewards reflect actual outcomes.
+
+SECURITY
+- No server-only case files are exposed to the frontend.
+- No secret credentials appear in client code.
+- No answer key is embedded in browser-accessible bundles.
+- No debug route leaks hidden ground truth.
+
+VISUAL QUALITY
+- All major screens have a consistent design.
+- No broken image assets.
+- No horizontal overflow on common mobile widths.
+- No unresponsive buttons.
+- No inaccessible text contrast or missing form labels.
+- Loading, error, empty, locked, and completed states are styled.
+
+Run the available build, lint, type-check, and test commands. Fix errors introduced by the implementation.
+
+# 26. IMPLEMENTATION PRIORITY
+
+Work in this order:
+
+PHASE 1 — FOUNDATION
+Inspect the repository, identify the stack, establish the design system, and implement authentication and route protection.
+
+PHASE 2 — VISUAL EXPERIENCE
+Implement the headquarters, case selection, case briefing, and the main investigation layout.
+
+PHASE 3 — GAMEPLAY
+Implement evidence inspection, suspect profiles, the evidence board, stage progression, and investigation history.
+
+PHASE 4 — BACKEND AND AI INTEGRATION
+Connect the existing APIs, recommendations, action tracking, pair analysis, theory evaluation, and secure reveal.
+
+PHASE 5 — PROGRESSION
+Implement scoring, XP, achievements, case unlocking, and persistent player progress.
+
+PHASE 6 — POLISH AND VALIDATION
+Improve responsive behavior, animations, accessibility, error handling, testing, and visual consistency.
+
+At the end of each phase, verify that the application still builds and that existing functionality has not been broken.
+
+# 27. FINAL ACCEPTANCE CRITERIA
+
+The project is complete only when:
+
+1. The first signed-out screen is a polished login screen.
+2. A player can authenticate through the configured system.
+3. The player reaches a professional game headquarters.
+4. All three official cases appear with the correct difficulty and information.
+5. The player can begin and resume an investigation.
+6. Each case supports the defined multi-stage gameplay flow.
+7. Evidence can be inspected and collected.
+8. Suspect profiles are navigable.
+9. Evidence can be selected and analyzed through the actual backend.
+10. The recommendation panel uses the existing recommendation endpoint.
+11. Player actions and investigation history are recorded.
+12. The player can submit a theory.
+13. The backend evaluates the theory.
+14. The final reveal is protected and shown at the correct time.
+15. Case scores, progression, and achievements are based on real state.
+16. The interface is visually cohesive, cinematic, responsive, and polished.
+17. The application builds successfully and its primary user journey has been tested.
+18. No critical button is decorative or nonfunctional.
+19. No hidden answers or server-only case data leak to the browser.
+20. The final result is a complete playable investigation experience, not merely a visual prototype.
+
+# FINAL INSTRUCTION
+
+Do not respond with another plan, a list of suggestions, or screenshots alone.
+
+Inspect the existing codebase and START IMPLEMENTING the complete experience.
+
+Prioritize the login-first flow, premium cinematic art direction, meaningful multi-stage gameplay, genuine backend integration, and secure case progression.
+
+Preserve the official case facts and existing working services. Improve the design substantially without sacrificing correctness.
+
+When finished, provide a concise implementation report stating:
+- What was implemented.
+- Which routes and gameplay stages work.
+- Which existing APIs were integrated.
+- Which tests and build checks passed.
+- Any genuine external configuration or functionality that remains incomplete.
+
+The goal is to deliver a professional, demonstrable AI Mystery Investigation game that looks exceptional and works end to end.

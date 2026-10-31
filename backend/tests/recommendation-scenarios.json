@@ -1,0 +1,31 @@
+[
+  {
+    "source": "AI Mystery Investigation.pdf, explicit scoring rules (pages 21-22)",
+    "name": "CASE-001: player viewed E1 and E2",
+    "history": {
+      "viewed": [
+        "E1",
+        "E2"
+      ],
+      "analyzed_pairs": []
+    },
+    "expected_focus": {
+      "daniel": 2
+    },
+    "expected_scores": {
+      "E3": 4,
+      "E4": 7,
+      "E5": 2,
+      "E6": -1,
+      "E7": -1,
+      "E8": 1,
+      "E9": 4
+    },
+    "expected_ranked_top_three": [
+      "E4",
+      "E3",
+      "E9"
+    ],
+    "note": "The worked example conflicts with its written rules for E5 (two-hop relation) and E8 (missing red-herring penalty). Expected values follow the written direct-link and -1 rules."
+  }
+]

@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #080B12;
+    color: #F3F6FC;
+    min-height: 100vh;
+    overflow-x: hidden;
+    margin: 0;
+  }
+}
+
+/* Custom scrollbars for dark cinematic terminal/dossier feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #080B12;
+}
+::-webkit-scrollbar-thumb {
+  background: #1F293D;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #324364;
+}
+
+/* Subtle scanline and atmospheric lighting utilities */
+.bg-vignette {
+  background: radial-gradient(circle at 50% 30%, rgba(26, 38, 64, 0.4) 0%, rgba(8, 11, 18, 0.95) 75%);
+}
+
+.case-border {
+  border: 1px solid rgba(77, 168, 255, 0.15);
+}
+
+.case-border-active {
+  border: 1px solid rgba(77, 168, 255, 0.5);
+  box-shadow: 0 0 15px rgba(77, 168, 255, 0.15);
+}
+
+.danger-border-active {
+  border: 1px solid rgba(231, 71, 88, 0.5);
+  box-shadow: 0 0 15px rgba(231, 71, 88, 0.15);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AI Mystery Investigation",
+  "description": "Every Clue Matters. Every Decision Changes the Case. A cinematic detective game featuring multi-stage criminal investigations, evidence analysis, and AI-assisted deduction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "CASE-001",
+    "title": "The Forged Check",
+    "subtitle": "A signature that should never have cleared.",
+    "difficulty": "Easy",
+    "duration": "20–30 min",
+    "chapter": "01",
+    "accent": "#d4a968",
+    "cover": "✳",
+    "intro": "An $18,500 company check has been cashed without authorization. The paper trail points in several directions. Somewhere between a shared printer and a bank teller, someone made sure the money disappeared.",
+    "location": "Sterling & Co. · First National Bank",
+    "date": "Tuesday · 2:15 PM",
+    "suspects": [
+      {
+        "id": "daniel",
+        "name": "Daniel Reed",
+        "role": "Junior Accountant",
+        "initials": "DR"
+      },
+      {
+        "id": "sarah",
+        "name": "Sarah Miller",
+        "role": "Office Manager",
+        "initials": "SM"
+      },
+      {
+        "id": "michael",
+        "name": "Michael Grant",
+        "role": "Sales Manager",
+        "initials": "MG"
+      },
+      {
+        "id": "emma",
+        "name": "Emma Collins",
+        "role": "Executive Assistant",
+        "initials": "EC"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "title": "Bank CCTV",
+        "type": "Surveillance",
+        "time": "2:07 PM",
+        "description": "A figure carrying a blue document folder enters First National Bank.",
+        "suspects": [
+          "daniel"
+        ]
+      },
+      {
+        "id": "E2",
+        "title": "Daniel's Statement",
+        "type": "Interview",
+        "time": "2:32 PM",
+        "description": "Daniel says he left at 1:30 PM and went directly home. He denies visiting the bank.",
+        "suspects": [
+          "daniel"
+        ]
+      },
+      {
+        "id": "E3",
+        "title": "Authorization System",
+        "type": "Digital record",
+        "time": "12:41 PM",
+        "description": "The disputed company check was created using Daniel's accounting workstation at 12:41 PM. The authorization record shows activity involving Daniel's workstation and Sarah's payment-approval permissions.",
+        "suspects": [
+          "daniel",
+          "sarah"
+        ]
+      },
+      {
+        "id": "E4",
+        "title": "Office CCTV / Checkbook",
+        "type": "Surveillance",
+        "time": "12:48 PM",
+        "description": "Daniel leaves the accounting room carrying the company checkbook.",
+        "suspects": [
+          "daniel"
+        ]
+      },
+      {
+        "id": "E5",
+        "title": "Blue Document Folder",
+        "type": "Physical evidence",
+        "time": "3:06 PM",
+        "description": "A blue folder identical to the one seen in the bank CCTV was found in Daniel's desk. Inside was a photocopy of the disputed check.",
+        "suspects": [
+          "daniel",
+          "emma"
+        ]
+      },
+      {
+        "id": "E6",
+        "title": "Sarah's Payment Approval",
+        "type": "Financial record",
+        "time": "12:18 PM",
+        "description": "Sarah approved two other legitimate checks that day. These approvals are unrelated to the disputed check.",
+        "suspects": [
+          "sarah"
+        ]
+      },
+      {
+        "id": "E7",
+        "title": "Michael's Bank Visit",
+        "type": "Witness note",
+        "time": "1:50 PM",
+        "description": "Michael's car was in the bank lot. He says he was depositing a personal check.",
+        "suspects": [
+          "michael"
+        ]
+      },
+      {
+        "id": "E8",
+        "title": "Shared Printer",
+        "type": "Forensics",
+        "time": "12:45 PM",
+        "description": "The check was printed on Emma's department printer, shared by three departments.",
+        "suspects": [
+          "emma",
+          "daniel"
+        ]
+      },
+      {
+        "id": "E9",
+        "title": "Check Cashing / Bank CCTV",
+        "type": "Bank record",
+        "time": "2:11 PM",
+        "description": "The disputed check was cashed at 2:11 PM. Bank CCTV shows Daniel entering the teller area at 2:07 PM.",
+        "suspects": [
+          "daniel"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CASE-002",
+    "title": "The Fake Pilot",
+    "subtitle": "Someone walked through security wearing another name.",
+    "difficulty": "Medium",
+    "duration": "30–40 min",
+    "chapter": "02",
+    "accent": "#83aab5",
+    "cover": "✈",
+    "intro": "At 8:30 PM, airport security finds an unauthorized visitor in a restricted crew area. The intruder wore Captain Wilson’s uniform. A trail of access records and confident witnesses leaves one question: who was underneath?",
+    "location": "Northfield International Airport",
+    "date": "Friday · 8:30 PM",
+    "suspects": [
+      {
+        "id": "alex",
+        "name": "Alex Turner",
+        "role": "Airline Operations Assistant",
+        "initials": "AT"
+      },
+      {
+        "id": "maya",
+        "name": "Maya Brooks",
+        "role": "Flight Attendant",
+        "initials": "MB"
+      },
+      {
+        "id": "james",
+        "name": "James Wilson",
+        "role": "Captain",
+        "initials": "JW"
+      },
+      {
+        "id": "robert",
+        "name": "Robert Hayes",
+        "role": "Security Officer",
+        "initials": "RH"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "title": "Restricted Corridor CCTV",
+        "type": "Surveillance",
+        "time": "7:42 PM",
+        "description": "A person in Captain Wilson’s uniform enters the restricted corridor. Their face is unclear.",
+        "suspects": [
+          "alex",
+          "james"
+        ]
+      },
+      {
+        "id": "E2",
+        "title": "Wilson Hotel Access",
+        "type": "Access record",
+        "time": "7:35 PM",
+        "description": "Captain Wilson’s hotel room opens using his personal access card.",
+        "suspects": [
+          "james"
+        ]
+      },
+      {
+        "id": "E3",
+        "title": "Spare Uniform Removal",
+        "type": "Inventory log",
+        "time": "6:58 PM",
+        "description": "A spare captain uniform is removed from storage using Alex Turner’s employee ID.",
+        "suspects": [
+          "alex"
+        ]
+      },
+      {
+        "id": "E4",
+        "title": "Alex's Statement",
+        "type": "Interview",
+        "time": "8:04 PM",
+        "description": "Alex says he finished at 6:30 PM and left the airport immediately.",
+        "suspects": [
+          "alex"
+        ]
+      },
+      {
+        "id": "E5",
+        "title": "Alex Badge Re-entry",
+        "type": "Access record",
+        "time": "7:21 PM",
+        "description": "Alex Turner’s employee badge re-enters the airport.",
+        "suspects": [
+          "alex"
+        ]
+      },
+      {
+        "id": "E6",
+        "title": "Maya's Statement",
+        "type": "Witness note",
+        "time": "7:40 PM",
+        "description": "Maya saw someone who appeared to be Captain Wilson. She could not identify the person.",
+        "suspects": [
+          "maya"
+        ]
+      },
+      {
+        "id": "E7",
+        "title": "Robert's Recognition",
+        "type": "Witness note",
+        "time": "7:45 PM",
+        "description": "Robert recognized the visitor by their uniform and appearance.",
+        "suspects": [
+          "robert"
+        ]
+      },
+      {
+        "id": "E8",
+        "title": "Wilson's Phone Connection",
+        "type": "Digital record",
+        "time": "7:39 PM",
+        "description": "Wilson’s phone connects to airport Wi-Fi, though the phone had been left in a locker.",
+        "suspects": [
+          "james",
+          "alex"
+        ]
+      },
+      {
+        "id": "E9",
+        "title": "Locker CCTV",
+        "type": "Surveillance",
+        "time": "7:05 PM",
+        "description": "Alex opens Captain Wilson’s locker.",
+        "suspects": [
+          "alex"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CASE-003",
+    "title": "The Identity Behind the Fraud",
+    "subtitle": "A client who never opened an account.",
+    "difficulty": "Hard",
+    "duration": "40–50 min",
+    "chapter": "03",
+    "accent": "#b68caa",
+    "cover": "⌁",
+    "intro": "A private investment firm discovers that $42,000 moved into an account created in Daniel Carter’s name. Daniel says he never opened it. Five people had access to pieces of his identity. The evidence is buried in the gaps between their records.",
+    "location": "Meridian Private Investments",
+    "date": "Monday · 11:47 AM",
+    "suspects": [
+      {
+        "id": "victor",
+        "name": "Victor Hayes",
+        "role": "Financial Consultant",
+        "initials": "VH"
+      },
+      {
+        "id": "laura",
+        "name": "Laura Bennett",
+        "role": "Account Manager",
+        "initials": "LB"
+      },
+      {
+        "id": "daniel",
+        "name": "Daniel Carter",
+        "role": "Client",
+        "initials": "DC"
+      },
+      {
+        "id": "samuel",
+        "name": "Samuel Brooks",
+        "role": "IT Administrator",
+        "initials": "SB"
+      },
+      {
+        "id": "nora",
+        "name": "Nora Ellis",
+        "role": "Receptionist",
+        "initials": "NE"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "E1",
+        "title": "Fraudulent Account Workstation",
+        "type": "Digital record",
+        "time": "11:47 AM",
+        "description": "The new account was created on a workstation assigned to financial consulting.",
+        "suspects": [
+          "victor",
+          "laura"
+        ]
+      },
+      {
+        "id": "E2",
+        "title": "Victor's Meeting Statement",
+        "type": "Interview",
+        "time": "11:30 AM",
+        "description": "Victor says he was in a client meeting from 11:30 until 12:30 PM.",
+        "suspects": [
+          "victor"
+        ]
+      },
+      {
+        "id": "E3",
+        "title": "Meeting Room Access",
+        "type": "Access record",
+        "time": "11:00 AM",
+        "description": "Victor reserved the meeting room, but no entry is recorded before noon.",
+        "suspects": [
+          "victor",
+          "laura"
+        ]
+      },
+      {
+        "id": "E4",
+        "title": "Victor's Credentials",
+        "type": "System log",
+        "time": "11:43 AM",
+        "description": "Victor’s employee credentials access the company system minutes before account creation.",
+        "suspects": [
+          "victor"
+        ]
+      },
+      {
+        "id": "E5",
+        "title": "Fraudulent Application",
+        "type": "Document",
+        "time": "11:47 AM",
+        "description": "The application is created on a computer assigned to Victor’s office.",
+        "suspects": [
+          "victor",
+          "daniel"
+        ]
+      },
+      {
+        "id": "E6",
+        "title": "Victor Office CCTV",
+        "type": "Surveillance",
+        "time": "11:39 AM",
+        "description": "Victor enters his office and remains there until 11:56 AM.",
+        "suspects": [
+          "victor",
+          "nora"
+        ]
+      },
+      {
+        "id": "E7",
+        "title": "Signature Comparison",
+        "type": "Forensics",
+        "time": "2:10 PM",
+        "description": "The signature resembles Daniel’s, but spacing and stroke order differ on closer examination.",
+        "suspects": [
+          "daniel",
+          "victor"
+        ]
+      },
+      {
+        "id": "E8",
+        "title": "Laura Badge Entry",
+        "type": "Access record",
+        "time": "11:35 AM",
+        "description": "Laura enters the financial department to retrieve a file.",
+        "suspects": [
+          "laura"
+        ]
+      },
+      {
+        "id": "E9",
+        "title": "Samuel Administrator Access",
+        "type": "System log",
+        "time": "11:43 AM",
+        "description": "Samuel has administrator privileges, but system records show his account was not used.",
+        "suspects": [
+          "samuel"
+        ]
+      },
+      {
+        "id": "E10",
+        "title": "Nora's Statement",
+        "type": "Interview",
+        "time": "12:05 PM",
+        "description": "Nora says Victor told her his meeting went well. She did not see him in the meeting room.",
+        "suspects": [
+          "nora",
+          "victor"
+        ]
+      }
+    ]
+  }
+]

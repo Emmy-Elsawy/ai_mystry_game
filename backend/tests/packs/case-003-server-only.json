@@ -1,0 +1,113 @@
+{
+  "case_id": "CASE-003",
+  "evidence_status": {
+    "E1": "key_clue",
+    "E2": "key_clue",
+    "E3": "key_clue",
+    "E4": "key_clue",
+    "E5": "key_clue",
+    "E6": "key_clue",
+    "E7": "key_clue",
+    "E8": "red_herring",
+    "E9": "red_herring",
+    "E10": "red_herring"
+  },
+  "evidence_relationships": [
+    {
+      "evidence_id_a": "E2",
+      "evidence_id_b": "E3",
+      "relation": "contradiction"
+    },
+    {
+      "evidence_id_a": "E2",
+      "evidence_id_b": "E6",
+      "relation": "contradiction"
+    },
+    {
+      "evidence_id_a": "E3",
+      "evidence_id_b": "E6",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E4",
+      "evidence_id_b": "E5",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E4",
+      "evidence_id_b": "E6",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E5",
+      "evidence_id_b": "E6",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E5",
+      "evidence_id_b": "E7",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E1",
+      "evidence_id_b": "E5",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E6",
+      "evidence_id_b": "E10",
+      "relation": "context"
+    },
+    {
+      "evidence_id_a": "E8",
+      "evidence_id_b": "E1",
+      "relation": "context"
+    },
+    {
+      "evidence_id_a": "E9",
+      "evidence_id_b": "E4",
+      "relation": "false contradiction"
+    }
+  ],
+  "recommended_investigation_paths": [
+    [
+      "E2",
+      "E3",
+      "E6",
+      "E4",
+      "E5",
+      "E7"
+    ],
+    [
+      "E4",
+      "E5",
+      "E7",
+      "E6"
+    ],
+    [
+      "E7",
+      "E5",
+      "E6"
+    ],
+    [
+      "E8",
+      "E1",
+      "E3"
+    ],
+    [
+      "E9",
+      "E4"
+    ]
+  ],
+  "ground_truth": {
+    "culprit": "Victor Hayes",
+    "solution": "Victor claimed to be in a meeting, but room access did not support it and CCTV places him in his office. His credentials were used moments before an account was created on his workstation.",
+    "key_evidence": [
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7"
+    ]
+  }
+}

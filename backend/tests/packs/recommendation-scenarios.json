@@ -1,0 +1,65 @@
+[
+  {
+    "source": "sources/AI Mystery Investigation.pdf, Recommendation Example (pages 22-23)",
+    "name": "CASE-001: player viewed E1 and E2",
+    "history": {
+      "viewed": [
+        "E1",
+        "E2"
+      ],
+      "analyzed_pairs": []
+    },
+    "expected_focus": {
+      "daniel": 2
+    },
+    "expected_scores": {
+      "E3": 4,
+      "E4": 7,
+      "E5": 2,
+      "E6": -1,
+      "E7": -1,
+      "E8": 1,
+      "E9": 4
+    },
+    "expected_ranked_top_three": [
+      "E4",
+      "E3",
+      "E9"
+    ],
+    "note": "The PDF says E3/E5/E9 tie at 4 and shows this order. It does not define tie-breaking."
+  },
+{
+  "name": "CASE-002: player viewed E4",
+  "case": "CASE-002",
+  "history": { "viewed": ["E4"], "analyzed_pairs": [] },
+  "expected_scores": { "E1": 2, "E2": 0, "E3": 4, "E5": 7, "E6": -1, "E7": -1, "E8": 1, "E9": 7 },
+  "expected_ranked_top_three": ["E5", "E9", "E3"]
+},
+{
+  "name": "CASE-003: player viewed E2",
+  "case": "CASE-003",
+  "history": { "viewed": ["E2"], "analyzed_pairs": [] },
+  "expected_scores": { "E1": 2, "E3": 7, "E4": 2, "E5": 2, "E6": 7, "E7": 2, "E8": -1, "E9": -1, "E10": 1 },
+  "expected_ranked_top_three": ["E3", "E6", "E1"]
+},
+{
+  "name": "CASE-003: cold start, no history",
+  "case": "CASE-003",
+  "history": { "viewed": [], "analyzed_pairs": [] },
+  "expected_scores": { "E1": 0, "E2": 0, "E3": 0, "E4": 0, "E5": 0, "E6": 0, "E7": 0, "E8": -1, "E9": -1, "E10": -1 },
+  "expected_ranked_top_three": ["E2", "E1", "E3"]
+},
+{
+  "name": "CASE-003: player viewed E4, direct leads break ties",
+  "case": "CASE-003",
+  "history": { "viewed": ["E4"], "analyzed_pairs": [] },
+  "expected_scores": { "E1": 2, "E2": 2, "E3": 2, "E5": 4, "E6": 4, "E7": 2, "E8": -1, "E9": 1, "E10": 1 },
+  "expected_ranked_top_three": ["E5", "E6", "E1"]
+},
+{
+  "name": "CASE-001: pair E3+E4 analyzed",
+  "case": "CASE-001",
+  "history": { "viewed": [], "analyzed_pairs": [["E3", "E4"]] },
+  "expected_scores": { "E1": 4, "E2": 7, "E5": 4, "E6": -1, "E7": -1, "E8": 1, "E9": 4 },
+  "expected_ranked_top_three": ["E2", "E5", "E1"]
+}]

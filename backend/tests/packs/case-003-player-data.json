@@ -1,0 +1,153 @@
+{
+  "id": "CASE-003",
+  "title": "The Identity Behind the Fraud",
+  "subtitle": "A client who never opened an account.",
+  "difficulty": "Hard",
+  "duration": "40–50 min",
+  "chapter": "03",
+  "accent": "#b68caa",
+  "cover": "⌁",
+  "intro": "A private investment firm discovers that $42,000 moved into an account created in Daniel Carter’s name. Daniel says he never opened it. Five people had access to pieces of his identity. The evidence is buried in the gaps between their records.",
+  "location": "Meridian Private Investments",
+  "date": "Monday · 11:47 AM",
+  "suspects": [
+    {
+      "id": "victor",
+      "name": "Victor Hayes",
+      "role": "Financial Consultant",
+      "initials": "VH"
+    },
+    {
+      "id": "laura",
+      "name": "Laura Bennett",
+      "role": "Account Manager",
+      "initials": "LB"
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel Carter",
+      "role": "Client",
+      "initials": "DC"
+    },
+    {
+      "id": "samuel",
+      "name": "Samuel Brooks",
+      "role": "IT Administrator",
+      "initials": "SB"
+    },
+    {
+      "id": "nora",
+      "name": "Nora Ellis",
+      "role": "Receptionist",
+      "initials": "NE"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "title": "Fraudulent Account Workstation",
+      "type": "Digital record",
+      "time": "11:47 AM",
+      "description": "The new account was created on a workstation assigned to financial consulting.",
+      "suspects": [
+        "victor",
+        "laura"
+      ]
+    },
+    {
+      "id": "E2",
+      "title": "Victor's Meeting Statement",
+      "type": "Interview",
+      "time": "11:30 AM",
+      "description": "Victor says he was in a client meeting from 11:30 until 12:30 PM.",
+      "suspects": [
+        "victor"
+      ]
+    },
+    {
+      "id": "E3",
+      "title": "Meeting Room Access",
+      "type": "Access record",
+      "time": "11:00 AM",
+      "description": "Victor reserved the meeting room, but no entry is recorded before noon.",
+      "suspects": [
+        "victor",
+        "laura"
+      ]
+    },
+    {
+      "id": "E4",
+      "title": "Victor's Credentials",
+      "type": "System log",
+      "time": "11:43 AM",
+      "description": "Victor’s employee credentials access the company system minutes before account creation.",
+      "suspects": [
+        "victor"
+      ]
+    },
+    {
+      "id": "E5",
+      "title": "Fraudulent Application",
+      "type": "Document",
+      "time": "11:47 AM",
+      "description": "The application is created on a computer assigned to Victor’s office.",
+      "suspects": [
+        "victor",
+        "daniel"
+      ]
+    },
+    {
+      "id": "E6",
+      "title": "Victor Office CCTV",
+      "type": "Surveillance",
+      "time": "11:39 AM",
+      "description": "Victor enters his office and remains there until 11:56 AM.",
+      "suspects": [
+        "victor",
+        "nora"
+      ]
+    },
+    {
+      "id": "E7",
+      "title": "Signature Comparison",
+      "type": "Forensics",
+      "time": "2:10 PM",
+      "description": "The signature resembles Daniel’s, but spacing and stroke order differ on closer examination.",
+      "suspects": [
+        "daniel",
+        "victor"
+      ]
+    },
+    {
+      "id": "E8",
+      "title": "Laura Badge Entry",
+      "type": "Access record",
+      "time": "11:35 AM",
+      "description": "Laura enters the financial department to retrieve a file.",
+      "suspects": [
+        "laura"
+      ]
+    },
+    {
+      "id": "E9",
+      "title": "Samuel Administrator Access",
+      "type": "System log",
+      "time": "11:43 AM",
+      "description": "Samuel has administrator privileges, but system records show his account was not used.",
+      "suspects": [
+        "samuel"
+      ]
+    },
+    {
+      "id": "E10",
+      "title": "Nora's Statement",
+      "type": "Interview",
+      "time": "12:05 PM",
+      "description": "Nora says Victor told her his meeting went well. She did not see him in the meeting room.",
+      "suspects": [
+        "nora",
+        "victor"
+      ]
+    }
+  ]
+}

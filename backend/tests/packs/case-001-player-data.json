@@ -1,0 +1,134 @@
+{
+  "id": "CASE-001",
+  "title": "The Forged Check",
+  "subtitle": "A signature that should never have cleared.",
+  "difficulty": "Easy",
+  "duration": "20–30 min",
+  "chapter": "01",
+  "accent": "#d4a968",
+  "cover": "✳",
+  "intro": "An $18,500 company check has been cashed without authorization. The paper trail points in several directions. Somewhere between a shared printer and a bank teller, someone made sure the money disappeared.",
+  "location": "Sterling & Co. · First National Bank",
+  "date": "Tuesday · 2:15 PM",
+  "suspects": [
+    {
+      "id": "daniel",
+      "name": "Daniel Reed",
+      "role": "Junior Accountant",
+      "initials": "DR"
+    },
+    {
+      "id": "sarah",
+      "name": "Sarah Miller",
+      "role": "Office Manager",
+      "initials": "SM"
+    },
+    {
+      "id": "michael",
+      "name": "Michael Grant",
+      "role": "Sales Manager",
+      "initials": "MG"
+    },
+    {
+      "id": "emma",
+      "name": "Emma Collins",
+      "role": "Executive Assistant",
+      "initials": "EC"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "title": "Bank CCTV",
+      "type": "Surveillance",
+      "time": "2:07 PM",
+      "description": "A figure carrying a blue document folder enters First National Bank.",
+      "suspects": [
+        "daniel"
+      ]
+    },
+    {
+      "id": "E2",
+      "title": "Daniel's Statement",
+      "type": "Interview",
+      "time": "2:32 PM",
+      "description": "Daniel says he left at 1:30 PM and went directly home. He denies visiting the bank.",
+      "suspects": [
+        "daniel"
+      ]
+    },
+    {
+      "id": "E3",
+      "title": "Authorization System",
+      "type": "Digital record",
+      "time": "12:41 PM",
+      "description": "The disputed company check was created using Daniel's accounting workstation at 12:41 PM. The authorization record shows activity involving Daniel's workstation and Sarah's payment-approval permissions.",
+      "suspects": [
+        "daniel",
+        "sarah"
+      ]
+    },
+    {
+      "id": "E4",
+      "title": "Office CCTV / Checkbook",
+      "type": "Surveillance",
+      "time": "12:48 PM",
+      "description": "Daniel leaves the accounting room carrying the company checkbook.",
+      "suspects": [
+        "daniel"
+      ]
+    },
+    {
+      "id": "E5",
+      "title": "Blue Document Folder",
+      "type": "Physical evidence",
+      "time": "3:06 PM",
+      "description": "A blue folder identical to the one seen in the bank CCTV was found in Daniel's desk. Inside was a photocopy of the disputed check.",
+      "suspects": [
+        "daniel",
+        "emma"
+      ]
+    },
+    {
+      "id": "E6",
+      "title": "Sarah's Payment Approval",
+      "type": "Financial record",
+      "time": "12:18 PM",
+      "description": "Sarah approved two other legitimate checks that day. These approvals are unrelated to the disputed check.",
+      "suspects": [
+        "sarah"
+      ]
+    },
+    {
+      "id": "E7",
+      "title": "Michael's Bank Visit",
+      "type": "Witness note",
+      "time": "1:50 PM",
+      "description": "Michael's car was in the bank lot. He says he was depositing a personal check.",
+      "suspects": [
+        "michael"
+      ]
+    },
+    {
+      "id": "E8",
+      "title": "Shared Printer",
+      "type": "Forensics",
+      "time": "12:45 PM",
+      "description": "The check was printed on Emma's department printer, shared by three departments.",
+      "suspects": [
+        "emma",
+        "daniel"
+      ]
+    },
+    {
+      "id": "E9",
+      "title": "Check Cashing / Bank CCTV",
+      "type": "Bank record",
+      "time": "2:11 PM",
+      "description": "The disputed check was cashed at 2:11 PM. Bank CCTV shows Daniel entering the teller area at 2:07 PM.",
+      "suspects": [
+        "daniel"
+      ]
+    }
+  ]
+}

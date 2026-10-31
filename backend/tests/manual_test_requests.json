@@ -1,0 +1,7 @@
+[
+  {"method":"GET","path":"/health"},
+  {"method":"GET","path":"/cases"},
+  {"method":"GET","path":"/cases/CASE-001/evidence"},
+  {"method":"POST","path":"/actions","body":{"player_id":"demo-player","case_id":"CASE-001","action_type":"evidence_viewed","evidence_id":"E1","metadata":{}}},
+  {"method":"GET","path":"/cases/CASE-001/recommendations?player_id=demo-player"}
+]

@@ -1,0 +1,133 @@
+{
+  "id": "CASE-002",
+  "title": "The Fake Pilot",
+  "subtitle": "Someone walked through security wearing another name.",
+  "difficulty": "Medium",
+  "duration": "30–40 min",
+  "chapter": "02",
+  "accent": "#83aab5",
+  "cover": "✈",
+  "intro": "At 8:30 PM, airport security finds an unauthorized visitor in a restricted crew area. The intruder wore Captain Wilson’s uniform. A trail of access records and confident witnesses leaves one question: who was underneath?",
+  "location": "Northfield International Airport",
+  "date": "Friday · 8:30 PM",
+  "suspects": [
+    {
+      "id": "alex",
+      "name": "Alex Turner",
+      "role": "Airline Operations Assistant",
+      "initials": "AT"
+    },
+    {
+      "id": "maya",
+      "name": "Maya Brooks",
+      "role": "Flight Attendant",
+      "initials": "MB"
+    },
+    {
+      "id": "james",
+      "name": "James Wilson",
+      "role": "Captain",
+      "initials": "JW"
+    },
+    {
+      "id": "robert",
+      "name": "Robert Hayes",
+      "role": "Security Officer",
+      "initials": "RH"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "title": "Restricted Corridor CCTV",
+      "type": "Surveillance",
+      "time": "7:42 PM",
+      "description": "A person in Captain Wilson’s uniform enters the restricted corridor. Their face is unclear.",
+      "suspects": [
+        "alex",
+        "james"
+      ]
+    },
+    {
+      "id": "E2",
+      "title": "Wilson Hotel Access",
+      "type": "Access record",
+      "time": "7:35 PM",
+      "description": "Captain Wilson’s hotel room opens using his personal access card.",
+      "suspects": [
+        "james"
+      ]
+    },
+    {
+      "id": "E3",
+      "title": "Spare Uniform Removal",
+      "type": "Inventory log",
+      "time": "6:58 PM",
+      "description": "A spare captain uniform is removed from storage using Alex Turner’s employee ID.",
+      "suspects": [
+        "alex"
+      ]
+    },
+    {
+      "id": "E4",
+      "title": "Alex's Statement",
+      "type": "Interview",
+      "time": "8:04 PM",
+      "description": "Alex says he finished at 6:30 PM and left the airport immediately.",
+      "suspects": [
+        "alex"
+      ]
+    },
+    {
+      "id": "E5",
+      "title": "Alex Badge Re-entry",
+      "type": "Access record",
+      "time": "7:21 PM",
+      "description": "Alex Turner’s employee badge re-enters the airport.",
+      "suspects": [
+        "alex"
+      ]
+    },
+    {
+      "id": "E6",
+      "title": "Maya's Statement",
+      "type": "Witness note",
+      "time": "7:40 PM",
+      "description": "Maya saw someone who appeared to be Captain Wilson. She could not identify the person.",
+      "suspects": [
+        "maya"
+      ]
+    },
+    {
+      "id": "E7",
+      "title": "Robert's Recognition",
+      "type": "Witness note",
+      "time": "7:45 PM",
+      "description": "Robert recognized the visitor by their uniform and appearance.",
+      "suspects": [
+        "robert"
+      ]
+    },
+    {
+      "id": "E8",
+      "title": "Wilson's Phone Connection",
+      "type": "Digital record",
+      "time": "7:39 PM",
+      "description": "Wilson’s phone connects to airport Wi-Fi, though the phone had been left in a locker.",
+      "suspects": [
+        "james",
+        "alex"
+      ]
+    },
+    {
+      "id": "E9",
+      "title": "Locker CCTV",
+      "type": "Surveillance",
+      "time": "7:05 PM",
+      "description": "Alex opens Captain Wilson’s locker.",
+      "suspects": [
+        "alex"
+      ]
+    }
+  ]
+}

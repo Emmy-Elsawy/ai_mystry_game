@@ -1,0 +1,94 @@
+{
+  "case_id": "CASE-001",
+  "evidence_status": {
+    "E1": "key_clue",
+    "E2": "key_clue",
+    "E3": "key_clue",
+    "E4": "key_clue",
+    "E5": "key_clue",
+    "E6": "red_herring",
+    "E7": "red_herring",
+    "E8": "red_herring",
+    "E9": "key_clue"
+  },
+  "evidence_relationships": [
+    {
+      "evidence_id_a": "E1",
+      "evidence_id_b": "E2",
+      "relation": "contradiction"
+    },
+    {
+      "evidence_id_a": "E1",
+      "evidence_id_b": "E9",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E2",
+      "evidence_id_b": "E4",
+      "relation": "contradiction"
+    },
+    {
+      "evidence_id_a": "E3",
+      "evidence_id_b": "E4",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E3",
+      "evidence_id_b": "E5",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E4",
+      "evidence_id_b": "E5",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E5",
+      "evidence_id_b": "E8",
+      "relation": "context"
+    },
+    {
+      "evidence_id_a": "E1",
+      "evidence_id_b": "E3",
+      "relation": "support"
+    },
+    {
+      "evidence_id_a": "E4",
+      "evidence_id_b": "E9",
+      "relation": "support"
+    }
+  ],
+  "recommended_investigation_paths": [
+    [
+      "E1",
+      "E2",
+      "E9"
+    ],
+    [
+      "E2",
+      "E1",
+      "E9"
+    ],
+    [
+      "E3",
+      "E4",
+      "E5"
+    ],
+    [
+      "E5",
+      "E3",
+      "E4"
+    ]
+  ],
+  "ground_truth": {
+    "culprit": "Daniel Reed",
+    "solution": "Daniel said he went straight home, but the workstation, checkbook, folder, and bank records place him at every step of the forgery.",
+    "key_evidence": [
+      "E1",
+      "E3",
+      "E4",
+      "E5",
+      "E9"
+    ]
+  }
+}
