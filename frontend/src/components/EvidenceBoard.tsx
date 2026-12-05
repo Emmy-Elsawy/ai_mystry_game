@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useGame } from '../context/GameContext';
 import { EvidenceItem, PairAnalysisResult } from '../types/game';
 import { apiAnalyzePair, apiRecordAction } from '../services/api';
@@ -40,6 +40,12 @@ export const EvidenceBoard: React.FC<EvidenceBoardProps> = ({
   const [analyzing, setAnalyzing] = useState(false);
   const [analysisResult, setAnalysisResult] = useState<PairAnalysisResult | null>(null);
   const [analyzedHistory, setAnalyzedHistory] = useState<PairAnalysisResult[]>([]);
+
+  useEffect(() => {
+    setAnalysisResult(null);
+    setAnalyzedHistory([]);
+    setSelectedIds([]);
+  }, [caseId]);
 
   const toggleSelect = (id: string) => {
     sound.playInspect();
@@ -307,3 +313,4 @@ export const EvidenceBoard: React.FC<EvidenceBoardProps> = ({
     </div>
   );
 };
+

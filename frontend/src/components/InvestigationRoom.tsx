@@ -86,7 +86,7 @@ export const InvestigationRoom: React.FC = () => {
 
   const loadCase = async () => {
     try {
-      setLoading(true);
+      if (!caseData) setLoading(true);
       const res = await apiFetchCaseDetail(activeCaseId, playerId);
       setCaseData(res.case);
       setInvestigation(res.investigation);
@@ -1120,3 +1120,4 @@ export const InvestigationRoom: React.FC = () => {
     </div>
   );
 };
+
